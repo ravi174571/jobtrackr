@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # jobtrackr
 
 A new Flutter project.
@@ -15,3 +16,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# jobtrackr
+>>>>>>> a6d95e3e85ce2ad36c57132cd2896de3baf2793c
